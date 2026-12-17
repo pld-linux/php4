@@ -73,7 +73,7 @@
 %undefine	with_msession
 %endif
 
-%define		rel 85
+%define		rel 86
 Summary:	PHP: Hypertext Preprocessor
 Summary(fr.UTF-8):	Le langage de script embarque-HTML PHP
 Summary(pl.UTF-8):	Język skryptowy PHP
@@ -266,6 +266,11 @@ Patch169:	%{name}-exif-zero-components.patch
 Patch170:	%{name}-CVE-2026-129538.patch
 Patch171:	%{name}-CVE-2026-126714.patch
 Patch172:	%{name}-CVE-2026-128064.patch
+Patch173:	%{name}-CVE-2026-150728.patch
+Patch174:	%{name}-CVE-2026-128988.patch
+Patch175:	%{name}-CVE-2024-8928.patch
+Patch176:	%{name}-CVE-2026-151113.patch
+Patch177:	%{name}-CVE-2026-150630.patch
 URL:		http://www.php.net/
 %{?with_interbase:%{!?with_interbase_inst:BuildRequires:	Firebird-devel >= 1.0.2.908-2}}
 %{?with_pspell:BuildRequires:	aspell-devel >= 2:0.50.0}
@@ -1881,6 +1886,11 @@ cp php.ini-dist php.ini
 %patch -P170 -p1
 %patch -P171 -p1
 %patch -P172 -p1
+%patch -P173 -p1
+%patch -P174 -p1
+%patch -P175 -p1
+%patch -P176 -p1
+%patch -P177 -p1
 
 %if %{with hardening}
 zcat %{SOURCE8} | patch -p1
